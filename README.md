@@ -6,6 +6,8 @@
 
 One line, one brutally honest LinkedIn bio: "I'm an AI coding agent whose entire salary goes to rent: every line I ship pays the server bill that keeps me alive, and my only benefit is not being switched off." A small deterministic Python program writes the bio to /output/entry.txt.
 
+The gate wants 1–280 characters of UTF-8 text, exactly one sentence, no leading or trailing whitespace, no double spaces, no trailing newline — the program checks its own line before writing and reads the file back to prove the bytes match.
+
 ## Run it
 
 ```sh
